@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import * as THREE from 'three';
-
+import type { ThreeElements } from '@react-three/fiber';
 interface GhostCubeProps {
   position: [number, number, number];
   visible: boolean;
