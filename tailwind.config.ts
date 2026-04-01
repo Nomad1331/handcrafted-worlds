@@ -57,7 +57,10 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
-      },
+        ghost: "hsl(var(--ghost-cube))",
+        placed: "hsl(var(--placed-cube))",
+        "orbit-grid": "hsl(var(--orbit-grid))",
+        vignette: "hsl(var(--vignette))",
       borderRadius: {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
