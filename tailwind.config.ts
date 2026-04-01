@@ -61,6 +61,7 @@ export default {
         placed: "hsl(var(--placed-cube))",
         "orbit-grid": "hsl(var(--orbit-grid))",
         vignette: "hsl(var(--vignette))",
+      },
       borderRadius: {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
