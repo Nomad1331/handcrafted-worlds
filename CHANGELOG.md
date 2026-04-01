@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.0] - 2026-04-01
+### Fixed
+- Camera orbit now driven by hand tracking (both hands pinching rotates camera via spherical coordinates)
+- Replaced mouse-based OrbitControls with programmatic HandDrivenCamera
+### Changed
+- Drag-build: pinch to start, drag to extend a line of ghost cubes, release to place all at once
+- HUD labels updated to match reference: READY / EDITING / ORBITING with block count
+- HUD styled with background panel matching reference screenshots
+
 ## [0.1.0] - 2026-04-01
 ### Added
 - Initial project setup with design system
