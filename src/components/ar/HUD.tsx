@@ -7,21 +7,22 @@ interface HUDProps {
 }
 
 const HUD = ({ isLoading, error, mode, handsDetected, voxelCount }: HUDProps) => {
-  const modeLabel = mode === 'build' ? '🟢 BUILD MODE' : mode === 'orbit' ? '🔵 ORBIT MODE' : '⚪ IDLE';
-  const modeColor = mode === 'build' ? 'text-accent' : mode === 'orbit' ? 'text-primary' : 'text-muted-foreground';
+  const modeLabel = mode === 'build' ? 'EDITING' : mode === 'orbit' ? 'ORBITING' : 'READY';
 
   return (
     <div className="fixed inset-0 pointer-events-none" style={{ zIndex: 30 }}>
-      {/* Top left status */}
-      <div className="absolute top-4 left-4 space-y-1">
-        <div className={`text-sm font-mono font-bold ${modeColor}`}>{modeLabel}</div>
-        <div className="text-xs font-mono text-muted-foreground">
-          Hands: {handsDetected} | Cubes: {voxelCount}
+      {/* Top left status — matches reference style */}
+      <div className="absolute top-4 left-4">
+        <div className="bg-secondary/80 backdrop-blur-sm rounded px-3 py-2">
+          <div className="text-sm font-mono font-bold text-foreground tracking-wide">{modeLabel}</div>
+          <div className="text-xs font-mono text-muted-foreground">
+            BLOCKS: {voxelCount}
+          </div>
+          {isLoading && (
+            <div className="text-xs font-mono text-accent animate-pulse mt-1">Loading hand tracking...</div>
+          )}
+          {error && <div className="text-xs font-mono text-destructive mt-1">{error}</div>}
         </div>
-        {isLoading && (
-          <div className="text-xs font-mono text-accent animate-pulse">Loading hand tracking...</div>
-        )}
-        {error && <div className="text-xs font-mono text-destructive">{error}</div>}
       </div>
 
       {/* Bottom center controls */}
