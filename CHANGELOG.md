@@ -1,7 +1,7 @@
 # Changelog
 
 ## [0.2.0] - 2026-04-01
-### Fixed
+### Fixede
 - Camera orbit now driven by hand tracking (both hands pinching rotates camera via spherical coordinates)
 - Replaced mouse-based OrbitControls with programmatic HandDrivenCamera
 ### Changed
